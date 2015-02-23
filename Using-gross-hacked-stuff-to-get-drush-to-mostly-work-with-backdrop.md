@@ -11,7 +11,7 @@ The easiest way to get this working is to just install Backdrop with the Kalabox
 To do this the old school way 
 ```
 git clone --depth 1 --branch backdrush https://github.com/pirog/drush.git /usr/local/src/backdrush
-ln -s /usr/local/src/backdrush/drush /usr/bin/backdrush
+ln -s /usr/local/src/backdrush/drush /usr/local/bin/backdrush
 chmod +x /usr/local/bin/backdrush
 cd /usr/local/src/backdrush && composer install --no-dev
 ```
