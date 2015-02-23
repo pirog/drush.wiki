@@ -1,4 +1,5 @@
 Ideally if we can get the alternate Boot class magic into Drush 7 with some additions to specify version handling and other very Drupally things we could run drush on backdrop with just the custom Boot class and preflight flies. 
+See: https://github.com/drush-ops/drush/issues/342
 
 However, until that glorious day of deliverance you can use this sloppy hacked up mess to get most of drush working with Backdrop. This is based on the work Greg Anderson has been doing to reorganize the preflight and boot. 
 
